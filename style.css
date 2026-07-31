@@ -1,0 +1,42 @@
+body{
+    background: #4F5D2F;
+            
+}
+
+.menu{
+    background: #DBD5B5;
+    width: 100%;
+    max-width: 700px;
+    margin:50px auto;
+    padding: 40px;
+    border: 8px solid #4B3B40;
+    border-radius:20px; 
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+    text-align: center;
+}
+
+.menu h1 {
+    display:inline-block;
+    background: #DBD5B5;
+    color: #4B3B40;;
+    padding: 10px 45px;
+    border-radius:50px;
+    font-family:'Cormorant Garamond',serif; 
+}
+
+.menu h5 {
+    margin-top:15px;
+    color:#666;
+    font-family:"Poppins";
+}   
+
+.coluna{
+    border-right:10px solid #4B3B40;
+}
+
+.row{
+    text-align: center;
+}
+.item{
+    color:#DBD5B5;
+}
